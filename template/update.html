@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post">
+        {% csrf_token %}
+        <label for="name">name</label>
+        <input type="text"name="name" value="{{data.name}}"><br>
+        <label for="employee_ID">employee_ID</label>
+        <input type="text"name="employee_ID" value="{{data.employee_ID}}"><br>
+        <label for="salary">salary</label>
+        <input type="text"name="salary" value="{{data.salary}}"><br>
+        <label for="status">status</label>
+        <input type="text" name="status" value="{{data.status}}"><br>
+        <label for="course">department</label>
+        <input type="text" name="department" value="{{data.department}}"><br>
+        <button type="submit">submit</button>
+
+    
+    </form>
+</body>
+</html>

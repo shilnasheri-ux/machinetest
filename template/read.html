@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post">
+        {% csrf_token %}
+        <input type="search" name="searchss" placeholders="search.....">
+        <button type="submit">search</button>
+    </form>
+    <table border="3">
+        <tr>
+            <th>name</th>
+            <th>id</th>
+            <th>salary</th>
+            <th>status</th>
+            <th>department</th>
+        
+            
+        </tr>
+        {% for i in data1 %}
+        <tr>
+            <td>{{i.name}}</td>
+            <td>{{i.employee_ID}}</td>
+            <td>{{i.salary}}</td>
+            <td>{{i.status}}</td>
+            <td>{{i.department}}</td>
+            <td><a href="{% url 'update' i.id %}">update</a></td>
+            <td><a href="{% url 'delete' i.id %}">delete</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
+
